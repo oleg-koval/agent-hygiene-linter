@@ -1,1 +1,4 @@
 CHANGELOG.md
+# Fleet syncs these byte for byte; reformatting them would register as drift.
+.agents/shared/olko/
+.github/workflows/fleet-automerge.yml
