@@ -41,6 +41,14 @@ npx lefthook install
   non-trivial branching — do not mock internal collaborators to hit coverage targets.
 - Public API exports go through `src/index.ts`. Internal types in `src/hygiene-types.ts`.
 
+## Shared workflow guidance
+
+For multi-step or multi-role work, start from the
+[routing guide](.agents/shared/olko/roles/olko-team.md). It links to the role files
+and to the pipelines in `.agents/shared/olko/pipelines/`. This file wins where they
+differ. Fleet manages everything under `.agents/shared/olko/`, so change it upstream in
+[oleg-koval/agents](https://github.com/oleg-koval/agents), not here.
+
 ## Don't
 
 - Don't bump version in package.json manually — semantic-release owns versioning.
